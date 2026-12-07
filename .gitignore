@@ -1,0 +1,11 @@
+.DS_Store
+frontend/node_modules
+backend/node_modules
+backend/config
+!backend/config/swagger.js
+frontend/dist
+backend/.env
+frontend/.env
+*.log
+*.err.log
+.env
